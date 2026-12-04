@@ -1,0 +1,19 @@
+{
+  "name": "Ronda Calistenia",
+  "short_name": "Ronda Fit",
+  "description": "Treinos de calistenia com peso corporal, progressão e histórico local.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#080f0c",
+  "theme_color": "#101a16",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
