@@ -17,6 +17,12 @@ Não exige etapa de build. No Render:
 - Links de vídeos externos do YouTube exigem internet.
 - Se uma atualização for publicada, abra o site novamente com internet para receber a versão nova.
 
+## Recursos de recuperação
+- A tela de treino oferece a opção **Hoje preciso de uma sessão leve / recuperação**.
+- Nesse modo, o aplicativo não registra uma sessão de força concluída: oferece descanso e, somente se confortável, caminhada leve ou respiração tranquila.
+- O modo é uma opção de autocuidado, não uma avaliação clínica nem um calendário menstrual.
+- O perfil SOP mantém a ponte de glúteos fora da rotina inicial temporariamente, até que a orientação recebida na academia seja esclarecida com a ginecologista.
+
 ## Histórico e privacidade
 - O histórico fica no armazenamento local do navegador/aparelho.
 - Não existe conta nem sincronização entre dispositivos.
