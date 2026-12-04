@@ -25,3 +25,10 @@ Não exige etapa de build. No Render:
 
 ## Atenção
 Plano inicial genérico. Escolha variações compatíveis com sua capacidade, priorize técnica e interrompa o exercício em caso de dor aguda, tontura, dor no peito ou falta de ar incomum. Não improvise equipamentos de puxada em portas ou móveis.
+
+## Perfis
+- O perfil Homem usa a paleta verde; Mulher usa a paleta rosa.
+- Cada perfil mantém seu próprio histórico local no mesmo navegador.
+- O seletor de perfil é uma preferência visual e não define capacidade, intensidade ou exercícios por sexo.
+- Ao ativar a opção SOP no perfil Mulher, o aplicativo oferece uma rotina inicial de menor impacto e orientações gerais alinhadas à diretriz internacional de 2023.
+- A rotina SOP não é tratamento médico nem uma prescrição individual. A SOP, isoladamente, não torna exercícios comuns proibidos. Ajustes dependem de condicionamento, sintomas e outras condições de saúde.
