@@ -38,3 +38,9 @@ Plano inicial genérico. Escolha variações compatíveis com sua capacidade, pr
 - O seletor de perfil é uma preferência visual e não define capacidade, intensidade ou exercícios por sexo.
 - Ao ativar a opção SOP no perfil Mulher, o aplicativo oferece uma rotina inicial de menor impacto e orientações gerais alinhadas à diretriz internacional de 2023.
 - A rotina SOP não é tratamento médico nem uma prescrição individual. A SOP, isoladamente, não torna exercícios comuns proibidos. Ajustes dependem de condicionamento, sintomas e outras condições de saúde.
+
+## Biblioteca e calendário
+- A biblioteca permite pesquisar exercícios e consultar foco muscular, instruções, erros comuns e progressões.
+- Os cartões visuais são elementos de apoio; as demonstrações em vídeo abrem no YouTube e exigem internet.
+- O calendário permite registrar treino de força, caminhada, mobilidade e descanso, com observações opcionais.
+- O calendário e o histórico são locais e separados por perfil. Use a exportação JSON para guardar uma cópia.
